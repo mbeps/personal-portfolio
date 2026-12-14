@@ -1,8 +1,8 @@
 import Link from "next/link";
 import ProjectItem from "@/components/material-items/project-item";
 import { Button } from "@/components/shadcn/ui/button";
+import displayedProjects from "@/config/home-projects";
 import { ROUTES } from "@/config/routes";
-import ProjectDatabaseKeys from "@/database/projects/project-database-keys";
 
 /**
  * Homepage showcase that spotlights a curated subset of the project database to tease the work archive.
@@ -12,17 +12,6 @@ import ProjectDatabaseKeys from "@/database/projects/project-database-keys";
  */
 const ProjectsSection = () => {
   const basePath: string = ROUTES.PROJECTS.path;
-
-  /**
-   * Only projects matching these slugs will be shown.
-   * In other words, only these projects will be displayed on the home page.
-   */
-  const displayedProjects: string[] = [
-    ProjectDatabaseKeys.AiChatClient,
-    ProjectDatabaseKeys.CarDealership,
-    ProjectDatabaseKeys.CommerzbankAppStatus,
-    ProjectDatabaseKeys.AlignmentInLargeLanguageModels,
-  ];
 
   return (
     <section id="projects" className="home-section-wrapper">
