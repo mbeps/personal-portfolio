@@ -7,7 +7,25 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": ["**", "!coverage", "!.next", "!node_modules", "!public"]
+    "includes": [
+      "app/**",
+      "components/**",
+      "config/**",
+      "database/**",
+      "enums/**",
+      "hooks/**",
+      "lib/**",
+      "providers/**",
+      "schemas/**",
+      "types/**",
+      "*.ts",
+      "*.js",
+      "*.mjs",
+      "*.json",
+      "!next-env.d.ts",
+      "!tsconfig.tsbuildinfo",
+      "!__tests__"
+    ]
   },
   "formatter": {
     "enabled": true,
