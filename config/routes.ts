@@ -95,7 +95,6 @@ export const ROUTES = {
     description: `
     Set of certificates demostrating my skills and knowledge in various domains.
   ` as const,
-    isMain: true as const,
     detail: (
       key: CertificateDatabaseKeys,
     ): `/certificates/${CertificateDatabaseKeys}` =>
@@ -107,6 +106,7 @@ export const ROUTES = {
     description: `
     Collection of technical blogs covering various topics highlighting my expertise and insights in theoretical and practical aspects.
   ` as const,
+    isMain: true as const,
     detail: (key: BlogDatabaseKeys): `/blogs/${BlogDatabaseKeys}` =>
       `${BLOGS_BASE}/${key}`,
   },
