@@ -175,6 +175,12 @@ describe("All Databases Integrity & Consistency", () => {
   });
 
   describe("RoleDatabaseMap integrity", () => {
+    it("should use Open Source Contributor as the open-source role name", () => {
+      expect(
+        rolesDatabase[RoleDatabaseKeys.OpenSourceContributor].name,
+      ).toBe("Open Source Contributor");
+    });
+
     it("should have all keys matching valid RoleDatabaseKeys enum values", () => {
       const enumValues = Object.values(RoleDatabaseKeys);
       expect(roleDatabaseKeys.length).toBe(Object.keys(rolesDatabase).length);

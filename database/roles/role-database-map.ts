@@ -121,7 +121,7 @@ const rolesMap: Database<RoleInterface> = {
     company: CompanyDatabaseKeys.Commerzbank,
   },
   [RoleDatabaseKeys.OpenSourceContributor]: {
-    name: "Community Member",
+    name: "Open Source Contributor",
     category: ExperienceCategoriesEnum.Software,
     type: ExperienceTypeEnum.Volunteering,
     company: CompanyDatabaseKeys.OpenSource,
