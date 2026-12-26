@@ -154,7 +154,7 @@ const CoursesPage: React.FC<{
 
           {/* University Name */}
           <div className="flex h-full items-center justify-center lg:justify-start">
-            <p className="mt-4 text-center font-bold text-2xl text-neutral-600 lg:mt-0 lg:ml-8 lg:text-left dark:text-neutral-300">
+            <p className="mt-4 text-center text-2xl font-bold text-neutral-600 lg:mt-0 lg:ml-8 lg:text-left dark:text-neutral-300">
               {courseData.university}
             </p>
           </div>
@@ -171,7 +171,7 @@ const CoursesPage: React.FC<{
               {/* <p className="text-center lg:text-left text-neutral-500 dark:text-neutral-400 italic">{`${courseData.startYear} - ${courseData.endYear}`}</p> */}
               {/* Grade */}
               {courseData.grade && (
-                <div className="flex w-full justify-center space-x-1 py-4 text-neutral-800 text-xl lg:justify-start dark:text-neutral-300">
+                <div className="flex w-full justify-center space-x-1 py-4 text-xl text-neutral-800 lg:justify-start dark:text-neutral-300">
                   <p className="font-bold">Grade:</p>
                   <p>{courseData.grade}</p>
                 </div>
@@ -232,7 +232,7 @@ const CoursesPage: React.FC<{
                             size={26}
                             className="text-neutral-500"
                           />
-                          <p className="font-semibold text-lg text-neutral-600 dark:text-neutral-400">
+                          <p className="text-lg font-semibold text-neutral-600 dark:text-neutral-400">
                             Certificate
                           </p>
                         </div>
@@ -266,7 +266,7 @@ const CoursesPage: React.FC<{
                   <AccordionTrigger>
                     <div className="flex items-center space-x-3">
                       <GrAppsRounded size={25} className="text-neutral-500" />
-                      <p className="font-semibold text-lg text-neutral-600 dark:text-neutral-400">
+                      <p className="text-lg font-semibold text-neutral-600 dark:text-neutral-400">
                         Related Material
                       </p>
                     </div>

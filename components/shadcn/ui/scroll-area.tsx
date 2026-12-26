@@ -39,7 +39,7 @@ const ScrollBar = ({
     )}
     {...props}
   >
-    <ScrollAreaPrimitive.Thumb className="relative flex-1 rounded-full bg-border" />
+    <ScrollAreaPrimitive.Thumb className="bg-border relative flex-1 rounded-full" />
   </ScrollAreaPrimitive.Scrollbar>
 );
 

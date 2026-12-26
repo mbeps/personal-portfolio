@@ -31,8 +31,8 @@ const AllEducationItem: React.FC<AllEducationItemProps> = ({
     <div className="mb-12 break-inside-avoid">
       <div className="mb-4 flex flex-col items-start justify-between md:flex-row md:items-center">
         <div>
-          <h3 className="font-bold text-2xl">{course.name}</h3>
-          <p className="font-semibold text-neutral-600 text-xl dark:text-neutral-400">
+          <h3 className="text-2xl font-bold">{course.name}</h3>
+          <p className="text-xl font-semibold text-neutral-600 dark:text-neutral-400">
             {course.university}
           </p>
         </div>
@@ -50,7 +50,7 @@ const AllEducationItem: React.FC<AllEducationItemProps> = ({
       </div>
 
       <div className="space-y-6">
-        <h4 className="mb-4 border-neutral-200 border-b-2 pb-2 font-bold text-xl uppercase tracking-wider dark:border-neutral-800">
+        <h4 className="mb-4 border-b-2 border-neutral-200 pb-2 text-xl font-bold tracking-wider uppercase dark:border-neutral-800">
           Modules
         </h4>
         {course.modules.map((moduleKey) => {
@@ -60,11 +60,11 @@ const AllEducationItem: React.FC<AllEducationItemProps> = ({
           return (
             <div
               key={moduleKey}
-              className="border-neutral-200 border-l-2 pl-4 dark:border-neutral-800"
+              className="border-l-2 border-neutral-200 pl-4 dark:border-neutral-800"
             >
               <Link
                 href={ROUTES.EDUCATION.module(courseKey, moduleKey)}
-                className="font-bold text-xl decoration-primary hover:underline"
+                className="decoration-primary text-xl font-bold hover:underline"
               >
                 {moduleData.name}
               </Link>

@@ -119,7 +119,7 @@ const CertificatesPage: React.FC<{ params: Params }> = async ({ params }) => {
 
           {/* Credential ID */}
           <div className="flex w-full flex-col align-middle">
-            <p className="wrap-break-word overflow-auto text-center text-l text-neutral-400 leading-7 dark:text-neutral-600">
+            <p className="text-l overflow-auto text-center leading-7 wrap-break-word text-neutral-400 dark:text-neutral-600">
               {certificateKey}
             </p>
           </div>
@@ -189,7 +189,7 @@ const CertificatesPage: React.FC<{ params: Params }> = async ({ params }) => {
                           className="w-auto md:w-full"
                         >
                           <Button variant="default">
-                            <div className="flex w-full justify-center gap-4 align-center md:justify-start">
+                            <div className="align-center flex w-full justify-center gap-4 md:justify-start">
                               <BsArrowUpRightCircle size={26} />
                               <p>Issuer Page</p>
                             </div>

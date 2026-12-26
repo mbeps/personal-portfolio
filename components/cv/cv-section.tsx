@@ -13,7 +13,7 @@ const CvSection: React.FC<CvSectionProps> = ({
 }) => {
   return (
     <section className={`mb-8 ${className}`}>
-      <h2 className="mb-4 border-neutral-200 border-b-2 pb-2 font-bold text-3xl uppercase tracking-wider dark:border-neutral-800">
+      <h2 className="mb-4 border-b-2 border-neutral-200 pb-2 text-3xl font-bold tracking-wider uppercase dark:border-neutral-800">
         {title}
       </h2>
       <div>{children}</div>

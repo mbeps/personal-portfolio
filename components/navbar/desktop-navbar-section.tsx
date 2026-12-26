@@ -15,7 +15,7 @@ interface NavbarSectionProps {
 const DesktopNavbarSection: React.FC<NavbarSectionProps> = ({ items }) => {
   return (
     <div className="hidden lg:block">
-      <div className="items-center justify-center space-y-7 md:flex md:space-x-4 md:space-y-0">
+      <div className="items-center justify-center space-y-7 md:flex md:space-y-0 md:space-x-4">
         {/* Links  */}
         {items
           .filter((item) => item.isMain)

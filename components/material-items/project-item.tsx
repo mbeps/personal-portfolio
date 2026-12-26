@@ -56,7 +56,7 @@ const ProjectItem: React.FC<ProjectItemProps> = ({
           </div>
         ) : (
           <div>
-            <div className="h-[110%] rounded-xl border-red-400 border-l-4 transition-all duration-500 ease-in-out dark:border-red-900" />
+            <div className="h-[110%] rounded-xl border-l-4 border-red-400 transition-all duration-500 ease-in-out dark:border-red-900" />
           </div>
         )}
 
@@ -67,7 +67,7 @@ const ProjectItem: React.FC<ProjectItemProps> = ({
         >
           {/* Project Title */}
           <Link href={`${basePath}/${projectKey}`}>
-            <h1 className="mb-2 flex flex-col items-center justify-center text-center font-bold text-3xl transition-colors duration-500 ease-in-out md:items-start md:text-left md:text-4xl md:hover:text-red-500 md:dark:hover:text-red-800">
+            <h1 className="mb-2 flex flex-col items-center justify-center text-center text-3xl font-bold transition-colors duration-500 ease-in-out md:items-start md:text-left md:text-4xl md:hover:text-red-500 md:dark:hover:text-red-800">
               {projectData.name}
             </h1>
           </Link>
@@ -81,7 +81,7 @@ const ProjectItem: React.FC<ProjectItemProps> = ({
           )}
 
           {/* Project Description */}
-          <p className="mt-4 mb-4 text-left text-neutral-600 text-xl leading-7 dark:text-neutral-400">
+          <p className="mt-4 mb-4 text-left text-xl leading-7 text-neutral-600 dark:text-neutral-400">
             {projectData.description}
           </p>
 

@@ -441,11 +441,6 @@
       overflow: hidden;
       background-color: var(--color-muted, #f8f9fa);
     }
-    :where(.dark) &:where(table.rounded-table, .typeset-scroll table),
-    .dark &:where(table.rounded-table, .typeset-scroll table) {
-      background-color: #141414;
-      border-color: #262626;
-    }
 
     &:where(thead th) {
       font-weight: 600;
@@ -454,21 +449,12 @@
       padding: 0.75em 1em;
       background-color: #ededed;
     }
-    :where(.dark) &:where(thead th),
-    .dark &:where(thead th) {
-      background-color: #202020;
-      border-block-end: 1px solid #262626;
-    }
 
     &:where(:is(tbody, tfoot) :is(td, th)) {
       padding: 0.75em 1em;
       text-align: start;
       vertical-align: top;
       border-block-start: 1px solid var(--typeset-rule);
-    }
-    :where(.dark) &:where(:is(tbody, tfoot) :is(td, th)),
-    .dark &:where(:is(tbody, tfoot) :is(td, th)) {
-      border-block-start: 1px solid #262626;
     }
     &:where(tbody th, tfoot th) {
       font-weight: 500;
@@ -486,6 +472,30 @@
     }
     &:where(li > pre) {
       margin-block-start: calc(0.5em / 0.875);
+    }
+
+    /* Dark mode table overrides (higher specificity, placed after base rules) */
+    :where(.dark) &:where(table.rounded-table, .typeset-scroll table) {
+      background-color: #141414;
+      border-color: #262626;
+    }
+    :where(.dark) &:where(thead th) {
+      background-color: #202020;
+      border-block-end: 1px solid #262626;
+    }
+    :where(.dark) &:where(:is(tbody, tfoot) :is(td, th)) {
+      border-block-start: 1px solid #262626;
+    }
+    .dark &:where(table.rounded-table, .typeset-scroll table) {
+      background-color: #141414;
+      border-color: #262626;
+    }
+    .dark &:where(thead th) {
+      background-color: #202020;
+      border-block-end: 1px solid #262626;
+    }
+    .dark &:where(:is(tbody, tfoot) :is(td, th)) {
+      border-block-start: 1px solid #262626;
     }
 
     @media print {

@@ -116,7 +116,7 @@ const Gallery: React.FC<GalleryProps> = ({ images, videos }) => {
                 )}
               </Carousel>
             )}
-            <div className="py-2 text-center text-muted-foreground text-sm">
+            <div className="text-muted-foreground py-2 text-center text-sm">
               Slide {current} of {count}
             </div>
           </TabsContent>
@@ -148,7 +148,7 @@ const Gallery: React.FC<GalleryProps> = ({ images, videos }) => {
                 )}
               </Carousel>
             )}
-            <div className="py-2 text-center text-muted-foreground text-sm">
+            <div className="text-muted-foreground py-2 text-center text-sm">
               Slide {current} of {count}
             </div>
           </TabsContent>
@@ -165,7 +165,7 @@ const Gallery: React.FC<GalleryProps> = ({ images, videos }) => {
                   <TabsTrigger
                     value="images"
                     variant="pill"
-                    className="flex flex-row space-x-2 rounded-full px-6 text-md text-neutral-700 transition-colors duration-700 dark:text-neutral-200"
+                    className="text-md flex flex-row space-x-2 rounded-full px-6 text-neutral-700 transition-colors duration-700 dark:text-neutral-200"
                   >
                     <LiaImageSolid fontSize={20} />
                     <span>Images</span>
@@ -177,7 +177,7 @@ const Gallery: React.FC<GalleryProps> = ({ images, videos }) => {
                   <TabsTrigger
                     value="demo"
                     variant="pill"
-                    className="flex flex-row space-x-2 rounded-full px-6 text-md text-neutral-700 transition-colors duration-700 dark:text-neutral-200"
+                    className="text-md flex flex-row space-x-2 rounded-full px-6 text-neutral-700 transition-colors duration-700 dark:text-neutral-200"
                   >
                     <LiaVideoSolid fontSize={20} />
                     <span>Videos</span>

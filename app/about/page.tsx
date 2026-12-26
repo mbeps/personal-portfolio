@@ -110,7 +110,7 @@ export default function About() {
           <AccordionTrigger>
             <div className="flex items-center space-x-3">
               <Info size={26} className="text-neutral-500" />
-              <p className="font-semibold text-lg text-neutral-600 dark:text-neutral-400">
+              <p className="text-lg font-semibold text-neutral-600 dark:text-neutral-400">
                 Summary
               </p>
             </div>
@@ -155,7 +155,7 @@ export default function About() {
           <AccordionTrigger>
             <div className="flex items-center space-x-3">
               <GrAppsRounded size={25} className="text-neutral-500" />
-              <p className="font-semibold text-lg text-neutral-600 dark:text-neutral-400">
+              <p className="text-lg font-semibold text-neutral-600 dark:text-neutral-400">
                 Related Material
               </p>
             </div>

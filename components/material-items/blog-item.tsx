@@ -21,7 +21,7 @@ const BlogItem: React.FC<BlogItemProps> = ({ blogKey }) => {
   return (
     <Link href={`${basePath}/${blogKey}`}>
       <div className="flex h-full max-h-70 min-h-45 transform cursor-pointer flex-col rounded-xl border border-neutral-300 bg-neutral-100 p-4 shadow-sm transition-all duration-500 ease-in-out hover:border-neutral-400 md:hover:scale-103 md:hover:bg-neutral-200 md:hover:shadow-lg dark:border-neutral-700 dark:bg-neutral-800 dark:hover:border-red-500 md:dark:hover:bg-red-950">
-        <h2 className="mb-4 font-bold text-neutral-900 text-xl dark:text-neutral-100">
+        <h2 className="mb-4 text-xl font-bold text-neutral-900 dark:text-neutral-100">
           {blogData.name}
         </h2>
         <p className="text-neutral-700 dark:text-neutral-300">

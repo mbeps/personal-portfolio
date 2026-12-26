@@ -31,7 +31,7 @@ const MaterialGroupSectionList: React.FC<MaterialGroupSectionListProps> = ({
   if (!groupedMaterial.length) {
     return (
       <div className="mt-8 flex min-w-full justify-center">
-        <h2 className="font-bold text-2xl">{emptyMessage}</h2>
+        <h2 className="text-2xl font-bold">{emptyMessage}</h2>
       </div>
     );
   }

@@ -17,8 +17,8 @@ const CvHeader = () => {
         />
       </div>
       <div className="flex flex-grow flex-col items-center text-center">
-        <h1 className="mb-2 font-bold text-4xl">{DEVELOPER.NAME}</h1>
-        <p className="mb-4 text-neutral-600 text-xl dark:text-neutral-400">
+        <h1 className="mb-2 text-4xl font-bold">{DEVELOPER.NAME}</h1>
+        <p className="mb-4 text-xl text-neutral-600 dark:text-neutral-400">
           {DEVELOPER.LOCATION}
         </p>
         <div className="mb-4">

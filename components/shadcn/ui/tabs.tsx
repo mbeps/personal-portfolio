@@ -11,7 +11,7 @@ const Tabs = TabsPrimitive.Root;
 const tabsListVariants = cva("inline-flex items-center justify-center", {
   variants: {
     variant: {
-      pill: "h-auto rounded-xl bg-muted p-1.5 text-muted-foreground",
+      pill: "bg-muted text-muted-foreground h-auto rounded-xl p-1.5",
       heading:
         "mb-2 w-full flex-col gap-4 bg-transparent md:w-auto md:flex-row md:gap-6",
     },
@@ -22,17 +22,12 @@ const tabsListVariants = cva("inline-flex items-center justify-center", {
 });
 
 const tabsTriggerVariants = cva(
-  "inline-flex items-center justify-center whitespace-nowrap ring-offset-background transition-all focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
+  "ring-offset-background focus-visible:ring-ring inline-flex items-center justify-center whitespace-nowrap transition-all focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-hidden disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
-        pill: `rounded-lg px-3 py-1.5 text-sm font-medium 
-               data-[active]:bg-white dark:data-[active]:bg-black
-               data-[active]:text-foreground data-[active]:shadow-xs`,
-        heading: `text-2xl md:text-2xl font-bold
-                  [&:not([data-active])]:text-neutral-400 dark:[&:not([data-active])]:text-neutral-600
-                  data-[active]:shadow-none data-[active]:bg-transparent dark:data-[active]:bg-transparent 
-                  transition-all duration-500`,
+        pill: `data-[active]:text-foreground rounded-lg px-3 py-1.5 text-sm font-medium data-[active]:bg-white data-[active]:shadow-xs dark:data-[active]:bg-black`,
+        heading: `text-2xl font-bold transition-all duration-500 data-[active]:bg-transparent data-[active]:shadow-none md:text-2xl dark:data-[active]:bg-transparent [&:not([data-active])]:text-neutral-400 dark:[&:not([data-active])]:text-neutral-600`,
       },
     },
     defaultVariants: {

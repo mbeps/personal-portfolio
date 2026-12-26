@@ -27,7 +27,7 @@ const ProjectsList: React.FC<ProjectsListProps> = ({
       <>
         {hasMultipleGroups && (
           <>
-            <div className="border-gray-200 border-b pb-1 dark:border-neutral-600" />
+            <div className="border-b border-gray-200 pb-1 dark:border-neutral-600" />
             <h2>{group.groupName}</h2>
           </>
         )}

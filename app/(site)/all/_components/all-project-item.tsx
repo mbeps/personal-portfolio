@@ -33,7 +33,7 @@ const AllProjectItem: React.FC<AllProjectItemProps> = ({
 
   return (
     <div className="mb-12 break-inside-avoid">
-      <h3 className="mb-2 font-bold text-2xl">{project.name}</h3>
+      <h3 className="mb-2 text-2xl font-bold">{project.name}</h3>
       <p className="mb-4 text-lg text-neutral-700 dark:text-neutral-300">
         {project.description}
       </p>
@@ -46,7 +46,7 @@ const AllProjectItem: React.FC<AllProjectItemProps> = ({
               href={project.deploymentURL}
               target="_blank"
               rel="noopener noreferrer"
-              className="break-all text-primary hover:underline"
+              className="text-primary break-all hover:underline"
             >
               {project.deploymentURL.replace(/^https?:\/\//, "")}
             </a>
@@ -59,7 +59,7 @@ const AllProjectItem: React.FC<AllProjectItemProps> = ({
               href={project.repositoryURL}
               target="_blank"
               rel="noopener noreferrer"
-              className="break-all text-primary hover:underline"
+              className="text-primary break-all hover:underline"
             >
               {project.repositoryURL.replace(/^https?:\/\//, "")}
             </a>
@@ -73,7 +73,7 @@ const AllProjectItem: React.FC<AllProjectItemProps> = ({
 
       {features && (
         <div className="mt-6">
-          <h4 className="mb-4 border-neutral-200 border-b-2 pb-2 font-bold text-xl uppercase tracking-wider dark:border-neutral-800">
+          <h4 className="mb-4 border-b-2 border-neutral-200 pb-2 text-xl font-bold tracking-wider uppercase dark:border-neutral-800">
             Key Features
           </h4>
           <Reader content={features} size="base" />

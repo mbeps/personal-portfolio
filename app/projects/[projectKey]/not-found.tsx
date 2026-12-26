@@ -10,7 +10,7 @@ export default function ProjectNotFound() {
     <div className="my-10 flex min-h-dvh flex-col items-center justify-center space-y-8 py-16 text-center sm:py-32 md:py-48">
       <div className="space-y-4">
         <h1 className="text-5xl text-red-500 dark:text-red-700">404</h1>
-        <h2 className="font-semibold text-3xl text-neutral-900 dark:text-neutral-100">
+        <h2 className="text-3xl font-semibold text-neutral-900 dark:text-neutral-100">
           Project Not Found
         </h2>
       </div>

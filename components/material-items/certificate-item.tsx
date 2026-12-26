@@ -66,7 +66,7 @@ const CertificateItem: React.FC<CertificateItemProps> = ({
       <div className="flex flex-col gap-8 px-4 py-4">
         {/* Certificate Title */}
         <Link href={customCertificatePage}>
-          <h1 className="text-center font-bold text-3xl transition-colors duration-700 ease-in-out md:text-4xl md:hover:text-red-500 md:dark:hover:text-red-800">
+          <h1 className="text-center text-3xl font-bold transition-colors duration-700 ease-in-out md:text-4xl md:hover:text-red-500 md:dark:hover:text-red-800">
             {certificateData.name}
           </h1>
         </Link>

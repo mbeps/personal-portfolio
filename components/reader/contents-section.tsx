@@ -79,7 +79,7 @@ const ContentsSection: React.FC<ContentsSectionProps> = ({
               <AccordionTrigger>
                 <div className="flex items-center space-x-3">
                   <CiCircleList size={26} className="text-neutral-500" />
-                  <p className="font-semibold text-lg text-neutral-600 dark:text-neutral-400">
+                  <p className="text-lg font-semibold text-neutral-600 dark:text-neutral-400">
                     View Contents
                   </p>
                 </div>

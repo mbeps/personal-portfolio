@@ -5,51 +5,21 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex cursor-pointer items-center justify-center whitespace-nowrap font-medium font-semibold text-md transition-all duration-500 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 md:hover:bg-red-400 md:dark:hover:bg-red-950",
+  "text-md focus-visible:ring-ring inline-flex cursor-pointer items-center justify-center font-medium font-semibold whitespace-nowrap transition-all duration-500 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-hidden disabled:pointer-events-none disabled:opacity-50 md:hover:bg-red-400 md:dark:hover:bg-red-950",
   {
     variants: {
       variant: {
-        default: `
-          text-neutral-700 dark:text-neutral-200 capitalize md:hover:text-neutral-700 dark:md:hover:text-neutral-200
-          shadow-xs md:hover:shadow-md
-          bg-neutral-100 dark:bg-neutral-800
-          md:hover:bg-neutral-100 dark:md:hover:bg-neutral-800
-          border-2 border-transparent dark:border-transparent
-          md:hover:border-red-500 dark:md:hover:border-red-800
-          transition-all duration-500 ease-in-out
-          border border-neutral-300 dark:border-neutral-700
-          `,
-        filled: `
-          text-neutral-100
-          shadow-sm md:hover:shadow-md
-          bg-red-500 dark:bg-red-800`,
+        default: `border border-2 border-neutral-300 border-transparent bg-neutral-100 text-neutral-700 capitalize shadow-xs transition-all duration-500 ease-in-out md:hover:border-red-500 md:hover:bg-neutral-100 md:hover:text-neutral-700 md:hover:shadow-md dark:border-neutral-700 dark:border-transparent dark:bg-neutral-800 dark:text-neutral-200 dark:md:hover:border-red-800 dark:md:hover:bg-neutral-800 dark:md:hover:text-neutral-200`,
+        filled: `bg-red-500 text-neutral-100 shadow-sm md:hover:shadow-md dark:bg-red-800`,
         destructive:
           "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline: `
-          text-red-500 md:hover:text-neutral-100
-          dark:text-red-500 dark:md:hover:text-neutral-100
-          border-red-500 dark:border-red-900 border-2
-          bg-transparent md:hover:bg-red-400 dark:md:hover:bg-red-900`,
+        outline: `border-2 border-red-500 bg-transparent text-red-500 md:hover:bg-red-400 md:hover:text-neutral-100 dark:border-red-900 dark:text-red-500 dark:md:hover:bg-red-900 dark:md:hover:text-neutral-100`,
         secondary:
           "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: `
-          text-red-500
-          bg-transparent
-          border-0 md:hover:text-neutral-100`,
+        ghost: `border-0 bg-transparent text-red-500 md:hover:text-neutral-100`,
         link: "text-primary underline-offset-4 hover:underline",
-        gradient: `
-          text-neutral-100
-          bg-linear-to-r
-          from-red-600 to-amber-500
-          dark:from-red-800 dark:to-amber-700
-          transform md:hover:scale-105
-          shadow-sm md:hover:shadow-xl`,
-        icon: `
-          text-neutral-800 dark:text-neutral-100
-          border-neutral-200 dark:border-neutral-800 border-2
-          bg-transparent md:hover:bg-neutral-200 dark:md:hover:bg-neutral-800
-          rounded-full
-        `,
+        gradient: `transform bg-linear-to-r from-red-600 to-amber-500 text-neutral-100 shadow-sm md:hover:scale-105 md:hover:shadow-xl dark:from-red-800 dark:to-amber-700`,
+        icon: `rounded-full border-2 border-neutral-200 bg-transparent text-neutral-800 md:hover:bg-neutral-200 dark:border-neutral-800 dark:text-neutral-100 dark:md:hover:bg-neutral-800`,
       },
       size: {
         default: "h-12 rounded-xl px-6 py-3",

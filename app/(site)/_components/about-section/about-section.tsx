@@ -25,15 +25,15 @@ const AboutSection = () => {
   return (
     <section id="about" className="home-section-wrapper">
       <div className="my-auto w-full">
-        <h1 className="text-center font-bold text-4xl">
+        <h1 className="text-center text-4xl font-bold">
           About Me
           <hr className="mx-auto my-4 h-1 w-6 rounded border-0 bg-red-500" />
         </h1>
 
-        <div className="flex flex-col items-stretch justify-center space-y-8 align-top md:space-y-5 lg:flex-row lg:space-x-6 lg:space-y-0 lg:p-4 lg:text-left">
+        <div className="flex flex-col items-stretch justify-center space-y-8 align-top md:space-y-5 lg:flex-row lg:space-y-0 lg:space-x-6 lg:p-4 lg:text-left">
           {/* Left section */}
           <div className="lg:w-1/2">
-            <h1 className="mt-6 mb-6 text-center font-bold text-2xl md:text-left">
+            <h1 className="mt-6 mb-6 text-center text-2xl font-bold md:text-left">
               Get to know me!
             </h1>
 
