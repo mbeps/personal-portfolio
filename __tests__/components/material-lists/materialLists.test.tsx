@@ -75,7 +75,7 @@ describe("Material Lists", () => {
       );
 
       expect(html).toContain("Nothing here");
-      expect(html).toContain("font-bold text-2xl");
+      expect(html).toContain("text-2xl font-bold");
     });
 
     test("should skip group named 'All' by default and render other groups", () => {
