@@ -16,7 +16,7 @@ describe("PATHS constants", () => {
 
   test("should resolve dynamic path functions", () => {
     expect(PATHS.COMPANY.LOGO(CompanyDatabaseKeys.Commerzbank)).toBe(
-      `/companies/${CompanyDatabaseKeys.Commerzbank}/logo.png`,
+      `/companies/${CompanyDatabaseKeys.Commerzbank}/logo.svg`,
     );
 
     const projPaths = PATHS.PROJECTS(ProjectDatabaseKeys.ForumDiscussions);
@@ -47,14 +47,14 @@ describe("PATHS constants", () => {
     expect(
       PATHS.CERTIFICATES(CertificateDatabaseKeys.UdemyMachineLearningAtoZ),
     ).toBe(
-      `/certificates/${CertificateDatabaseKeys.UdemyMachineLearningAtoZ}.jpg`,
+      `/certificates/${CertificateDatabaseKeys.UdemyMachineLearningAtoZ}.svg`,
     );
 
     const eduPaths = PATHS.EDUCATION(
       CourseDatabaseKeys.KCL_ArtificialIntelligence,
     );
     expect(eduPaths.LOGO).toBe(
-      `/education/${CourseDatabaseKeys.KCL_ArtificialIntelligence}/logo.png`,
+      `/education/${CourseDatabaseKeys.KCL_ArtificialIntelligence}/logo.svg`,
     );
     expect(eduPaths.CERTIFICATE).toBe(
       `/education/${CourseDatabaseKeys.KCL_ArtificialIntelligence}/certificate.jpg`,

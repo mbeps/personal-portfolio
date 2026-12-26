@@ -25,7 +25,7 @@ const AllBlogItem: React.FC<AllBlogItemProps> = ({ blog, blogKey }) => {
   return (
     <div className="break-inside-avoid">
       <Link href={ROUTES.BLOGS.detail(blogKey)} className="group">
-        <h3 className="font-bold text-2xl decoration-primary group-hover:underline">
+        <h3 className="decoration-primary text-2xl font-bold group-hover:underline">
           {blog.name}
         </h3>
       </Link>

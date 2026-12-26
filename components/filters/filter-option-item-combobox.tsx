@@ -66,7 +66,7 @@ const FilterOptionItemCombobox: React.FC<FilterOptionItemComboboxProps> = ({
           >
             <div className="flex flex-col items-start space-y-1">
               <span>{selectedFilterCategory.sectionName}</span>
-              <span className="text-neutral-500 text-sm dark:text-neutral-400">
+              <span className="text-sm text-neutral-500 dark:text-neutral-400">
                 {currentFilterOptionName}
               </span>
             </div>

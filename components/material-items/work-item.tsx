@@ -42,7 +42,7 @@ const WorkItem: React.FC<WorkItemProps> = ({ roleKey }) => {
       : roleData.endDate.toString();
 
   return (
-    <div className="flex flex-col space-x-0 space-y-2 rounded-xl border border-neutral-300 bg-neutral-100 p-4 shadow-sm transition-all duration-500 ease-in-out md:flex-row md:space-x-8 md:space-y-0 dark:border-neutral-700 dark:bg-neutral-800">
+    <div className="flex flex-col space-y-2 space-x-0 rounded-xl border border-neutral-300 bg-neutral-100 p-4 shadow-sm transition-all duration-500 ease-in-out md:flex-row md:space-y-0 md:space-x-8 dark:border-neutral-700 dark:bg-neutral-800">
       {/* Left Section */}
       <div className="flex flex-col items-center space-y-2">
         {/* Logo */}
@@ -59,7 +59,7 @@ const WorkItem: React.FC<WorkItemProps> = ({ roleKey }) => {
                     alt={`Logo for ${companyData.name}`}
                     fill={true}
                     sizes="80px"
-                    className="rounded-full object-cover shadow-lg transition-all duration-500 ease-in-out"
+                    className="rounded-full object-contain shadow-lg transition-all duration-500 ease-in-out"
                     quality={30}
                     loading="eager"
                     priority
@@ -107,7 +107,7 @@ const WorkItem: React.FC<WorkItemProps> = ({ roleKey }) => {
       {/* Right Section */}
       <div className="flex flex-col items-center space-y-4 rounded-xl text-left transition-colors duration-700 ease-in-out sm:p-0 md:items-start md:space-y-2">
         <Link href={rolePage}>
-          <h2 className="text-center font-bold text-3xl transition-colors duration-700 ease-in-out md:text-3xl md:hover:text-red-500 md:dark:hover:text-red-800">
+          <h2 className="text-center text-3xl font-bold transition-colors duration-700 ease-in-out md:text-3xl md:hover:text-red-500 md:dark:hover:text-red-800">
             {roleData.name}
           </h2>
         </Link>

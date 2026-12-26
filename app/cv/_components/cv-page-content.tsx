@@ -84,7 +84,7 @@ const CvPageContent: React.FC<CvPageContentProps> = ({
           />
           <label
             htmlFor="archive-mode"
-            className="font-medium text-base leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+            className="text-base leading-none font-medium peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
           >
             Show Archived
           </label>

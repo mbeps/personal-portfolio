@@ -45,10 +45,10 @@ const HeroSection = () => {
         {/* Left / Bottom Section */}
         <div className="w-full items-center justify-center space-y-4 sm:space-y-5 md:mt-1 md:space-y-4 lg:w-3/5 lg:justify-start">
           <div className="flex flex-col space-y-2">
-            <h2 className="font-normal text-3xl text-neutral-600 md:text-5xl dark:text-neutral-300">
+            <h2 className="text-3xl font-normal text-neutral-600 md:text-5xl dark:text-neutral-300">
               {`Hi, I'm`}
             </h2>
-            <h1 className="font-bold text-5xl md:text-7xl">{DEVELOPER.NAME}</h1>
+            <h1 className="text-5xl font-bold md:text-7xl">{DEVELOPER.NAME}</h1>
           </div>
 
           {/* Roles */}
@@ -65,7 +65,7 @@ const HeroSection = () => {
 
           {/* Buttons */}
           <div className="flex w-full justify-center lg:justify-start">
-            <div className="mt-5 flex w-full flex-col space-y-2 md:mt-6 md:w-3/5 md:flex-row md:space-x-3 md:space-y-0">
+            <div className="mt-5 flex w-full flex-col space-y-2 md:mt-6 md:w-3/5 md:flex-row md:space-y-0 md:space-x-3">
               <Link href="#projects" className="w-full">
                 <Button variant="gradient" className="w-full">
                   Projects

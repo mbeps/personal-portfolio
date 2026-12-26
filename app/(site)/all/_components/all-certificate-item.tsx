@@ -26,7 +26,7 @@ const AllCertificateItem: React.FC<AllCertificateItemProps> = ({
   return (
     <div className="mb-10 break-inside-avoid">
       <div className="mb-2">
-        <h3 className="font-bold text-2xl">{certificate.name}</h3>
+        <h3 className="text-2xl font-bold">{certificate.name}</h3>
         <div className="text-lg text-neutral-500 dark:text-neutral-400">
           {certificate.issuer}
         </div>
@@ -45,7 +45,7 @@ const AllCertificateItem: React.FC<AllCertificateItemProps> = ({
       {certificate.learningOutcomes &&
         certificate.learningOutcomes.length > 0 && (
           <div className="mt-4">
-            <h4 className="mb-4 border-neutral-200 border-b-2 pb-2 font-bold text-xl uppercase tracking-wider dark:border-neutral-800">
+            <h4 className="mb-4 border-b-2 border-neutral-200 pb-2 text-xl font-bold tracking-wider uppercase dark:border-neutral-800">
               Learning Outcomes
             </h4>
             <ul className="list-inside list-disc space-y-1 text-neutral-700 dark:text-neutral-300">

@@ -40,6 +40,95 @@ import type Database from "@/types/database/database";
 import type FilterOption from "@/types/filters/filter-option";
 import type CategorisedSkillsInterface from "@/types/skills/categorised-skills-interface";
 
+interface TechnologiesModalContentProps {
+  currentGroupedName: string;
+  options: FilterOption[];
+  groupedBy: string;
+  setGroupedBy: (value: string) => void;
+  groupedSkills: CategorisedSkillsInterface[];
+}
+
+/**
+ * Shared content component used by both Dialog and Drawer.
+ */
+const TechnologiesModalContent: React.FC<TechnologiesModalContentProps> = ({
+  currentGroupedName,
+  options,
+  groupedBy,
+  setGroupedBy,
+  groupedSkills,
+}) => (
+  <>
+    <div className="w-full px-6 pt-6">
+      <h2>Technologies</h2>
+    </div>
+
+    <ScrollArea className="h-full w-full grow">
+      <div className="px-6 pb-4">
+        <div className="mt-4 flex">
+          <div className="mt-2.5 mr-2 grow text-right text-neutral-700 dark:text-neutral-300">
+            Group by:
+          </div>
+
+          <DropdownMenu>
+            <DropdownMenuTrigger
+              render={
+                <Button variant="default" className="w-48">
+                  <div className="flex w-full items-start justify-between space-x-2">
+                    <span>{currentGroupedName}</span>
+                    <BsChevronDown
+                      fontSize={16}
+                      className="mt-1 text-neutral-700 dark:text-neutral-200"
+                    />
+                  </div>
+                </Button>
+              }
+            />
+            <DropdownMenuContent className="w-48">
+              {options.map((option) => (
+                <DropdownMenuItem
+                  key={option.slug}
+                  className={`${option.slug === groupedBy ? "font-bold" : ""}`}
+                  onSelect={() => setGroupedBy(option.slug)}
+                >
+                  {option.entryName}
+                </DropdownMenuItem>
+              ))}
+            </DropdownMenuContent>
+          </DropdownMenu>
+        </div>
+
+        {/* List of Skills */}
+        <div className="mt-4 space-y-16 text-center md:text-left">
+          {groupedSkills.map((categoryData, index) => (
+            <div key={index}>
+              <h3>{categoryData.skillCategoryName}</h3>
+              <div className="z-10 flex flex-row flex-wrap justify-center md:justify-start">
+                {categoryData.skills.map((skillSlug) => (
+                  <SkillTag key={skillSlug} skillKey={skillSlug} />
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="py-12" />
+
+        {/* All Material Button */}
+        <div className="flex flex-col flex-wrap justify-start text-center md:text-left">
+          <Link href={ROUTES.SKILLS.path}>
+            <div className="w-full">
+              <Button variant="gradient" className="w-full">
+                {"All Technologies & Skills"}
+              </Button>
+            </div>
+          </Link>
+        </div>
+      </div>
+    </ScrollArea>
+  </>
+);
+
 /**
  * Expands the homepage “Technologies” tag list into a full modal/drawer so visitors can browse grouped skills without leaving the page.
  * Shares grouping logic with the skills directory and offers a CTA into `/skills`.
@@ -114,83 +203,6 @@ const TechnologiesModal: React.FC = () => {
     options.find((option) => option.slug === groupedBy)?.entryName ||
     "Category";
 
-  /**
-   * Shared content component used by both Dialog and Drawer
-   */
-  const ModalContent = () => (
-    <>
-      <div className="w-full px-6 pt-6">
-        <h2>Technologies</h2>
-      </div>
-
-      <ScrollArea className="h-full w-full grow">
-        <div className="px-6 pb-4">
-          <div className="mt-4 flex">
-            <div className="mt-2.5 mr-2 grow text-right text-neutral-700 dark:text-neutral-300">
-              Group by:
-            </div>
-
-            <DropdownMenu>
-              <DropdownMenuTrigger
-                render={
-                  <Button variant="default" className="w-48">
-                    <div className="flex w-full items-start justify-between space-x-2">
-                      <span>{currentGroupedName}</span>
-                      <BsChevronDown
-                        fontSize={16}
-                        className="mt-1 text-neutral-700 dark:text-neutral-200"
-                      />
-                    </div>
-                  </Button>
-                }
-              />
-              <DropdownMenuContent className="w-48">
-                {options.map((option) => (
-                  <DropdownMenuItem
-                    key={option.slug}
-                    className={`${
-                      option.slug === groupedBy ? "font-bold" : ""
-                    }`}
-                    onSelect={() => setGroupedBy(option.slug)}
-                  >
-                    {option.entryName}
-                  </DropdownMenuItem>
-                ))}
-              </DropdownMenuContent>
-            </DropdownMenu>
-          </div>
-
-          {/* List of Skills */}
-          <div className="mt-4 space-y-16 text-center md:text-left">
-            {groupedSkills.map((categoryData, index) => (
-              <div key={index}>
-                <h3>{categoryData.skillCategoryName}</h3>
-                <div className="z-10 flex flex-row flex-wrap justify-center md:justify-start">
-                  {categoryData.skills.map((skillSlug) => (
-                    <SkillTag key={skillSlug} skillKey={skillSlug} />
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="py-12" />
-
-          {/* All Material Button */}
-          <div className="flex flex-col flex-wrap justify-start text-center md:text-left">
-            <Link href={ROUTES.SKILLS.path}>
-              <div className="w-full">
-                <Button variant="gradient" className="w-full">
-                  {"All Technologies & Skills"}
-                </Button>
-              </div>
-            </Link>
-          </div>
-        </div>
-      </ScrollArea>
-    </>
-  );
-
   return (
     <>
       {isDesktop ? (
@@ -202,7 +214,13 @@ const TechnologiesModal: React.FC = () => {
           />
           <DialogContent>
             <DialogTitle className="sr-only">Technologies</DialogTitle>
-            <ModalContent />
+            <TechnologiesModalContent
+              currentGroupedName={currentGroupedName}
+              options={options}
+              groupedBy={groupedBy}
+              setGroupedBy={setGroupedBy}
+              groupedSkills={groupedSkills}
+            />
           </DialogContent>
         </Dialog>
       ) : (
@@ -212,7 +230,13 @@ const TechnologiesModal: React.FC = () => {
             <Tag onClick={handleOpenModal}>...</Tag>
           </DrawerTrigger>
           <DrawerContent className="flex h-[75vh] flex-col justify-start">
-            <ModalContent />
+            <TechnologiesModalContent
+              currentGroupedName={currentGroupedName}
+              options={options}
+              groupedBy={groupedBy}
+              setGroupedBy={setGroupedBy}
+              groupedSkills={groupedSkills}
+            />
           </DrawerContent>
         </Drawer>
       )}

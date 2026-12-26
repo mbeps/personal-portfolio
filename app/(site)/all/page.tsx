@@ -121,13 +121,13 @@ const AllPage: React.FC = () => {
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
       {/* Inline Header */}
-      <header className="mb-4 border-neutral-200 border-b-2 pb-2 dark:border-neutral-800">
-        <h1 className="mb-2 font-bold text-4xl">{DEVELOPER.NAME}</h1>
-        <div className="space-y-2 font-medium text-neutral-600 text-xl dark:text-neutral-400">
+      <header className="mb-4 border-b-2 border-neutral-200 pb-2 dark:border-neutral-800">
+        <h1 className="mb-2 text-4xl font-bold">{DEVELOPER.NAME}</h1>
+        <div className="space-y-2 text-xl font-medium text-neutral-600 dark:text-neutral-400">
           <p>{DEVELOPER.LOCATION}</p>
           <p>{DEVELOPER.SUBTITLES.join(" · ")}</p>
         </div>
-        <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 font-bold text-lg">
+        <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-lg font-bold">
           {socialLinks
             .filter((link) => link.name !== "Email")
             .map((link) => (

@@ -40,7 +40,7 @@ const RelatedSkillsSection: React.FC<RelatedSkillsSectionProps> = ({
 
   return (
     <>
-      <div className="border-gray-200 border-b py-5 dark:border-neutral-600" />
+      <div className="border-b border-gray-200 py-5 dark:border-neutral-600" />
       <div className="mt-4 text-center md:text-left">
         <h2>Related Skills</h2>
         <SkillTableSection allGroupedSkills={allGroupedSkills} />

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="256" height="256">
+  <g transform="translate(11.6228 12.5439) scale(0.767544)">
+    <path d="M 33.4 91.2        A 44 44 0 1 1 66.6 91.2        L 55.6 60.8        A 14 14 0 1 0 44.4 60.8        Z" fill="#3da639" stroke="#1d5319" stroke-width="3.2" stroke-linejoin="round" />
+  </g>
+</svg>

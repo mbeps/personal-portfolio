@@ -11,7 +11,7 @@ const HomeButton: React.FC = () => {
   return (
     <div className="cursor-pointer">
       <Link href={ROUTES.HOME.path}>
-        <h2 className="font-bold text-2xl transition-colors duration-700 ease-in-out md:hover:text-red-500 md:dark:hover:text-red-800">
+        <h2 className="text-2xl font-bold transition-colors duration-700 ease-in-out md:hover:text-red-500 md:dark:hover:text-red-800">
           {DEVELOPER.NAME}
         </h2>
       </Link>

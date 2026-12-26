@@ -28,7 +28,7 @@ export const PATHS = {
   },
   COMPANY: {
     LOGO: (companyKey: CompanyDatabaseKeys) =>
-      `${COMPANIES_BASE}/${companyKey}/logo.png`,
+      `${COMPANIES_BASE}/${companyKey}/logo.svg`,
   },
   PROJECTS: (projectKey: ProjectDatabaseKeys) => ({
     COVER: `${PROJECTS_BASE}/${projectKey}/cover.png`,
@@ -44,9 +44,9 @@ export const PATHS = {
     RESPONSIBILITIES: `public${ROLES_BASE}/${roleKey}/responsibilities.md`,
   }),
   CERTIFICATES: (certificateKey: CertificateDatabaseKeys) =>
-    `${CERTIFICATES_BASE}/${certificateKey}.jpg`,
+    `${CERTIFICATES_BASE}/${certificateKey}.svg`,
   EDUCATION: (courseKey: CourseDatabaseKeys) => ({
-    LOGO: `${EDUCATION_BASE}/${courseKey}/logo.png`,
+    LOGO: `${EDUCATION_BASE}/${courseKey}/logo.svg`,
     CERTIFICATE: `${EDUCATION_BASE}/${courseKey}/certificate.jpg`,
   }),
   BLOGS: (blogKey: BlogDatabaseKeys) => ({

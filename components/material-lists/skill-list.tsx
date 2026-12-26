@@ -64,7 +64,7 @@ const SkillList: React.FC<SkillListProps> = ({ skills }) => {
                     </h3>
                   </CardTitle>
                 </CardHeader>
-                <CardContent className="flex flex-row flex-wrap justify-centermd:justify-start">
+                <CardContent className="justify-centermd:justify-start flex flex-row flex-wrap">
                   {Object.entries(categoryData.skills).map(
                     ([count, skillKey]) => (
                       <SkillTag
@@ -83,7 +83,7 @@ const SkillList: React.FC<SkillListProps> = ({ skills }) => {
           ))
         ) : (
           <div className="mt-8 flex min-w-full justify-center">
-            <h2 className="font-bold text-2xl">No Matching Skills</h2>
+            <h2 className="text-2xl font-bold">No Matching Skills</h2>
           </div>
         )}
       </div>

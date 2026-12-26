@@ -27,13 +27,7 @@ const NavbarOverlay: React.FC<OverlayProps> = ({ isOpen, items }) => {
   }
 
   const overlayStyle = twMerge(
-    `fixed top-0 right-0 h-screen w-full z-40 
-    transform ${isOpen ? "translate-x-0" : "translate-x-full"}
-    transition-all duration-700 ease-in-out
-    bg-white dark:bg-neutral-900 overflow-y-auto
-    backdrop-blur-xl 
-    bg-opacity-60 dark:bg-opacity-60
-    flex flex-col justify-between`,
+    `fixed top-0 right-0 z-40 h-screen w-full transform ${isOpen ? "translate-x-0" : "translate-x-full"}transition-all bg-opacity-60 dark:bg-opacity-60 flex flex-col justify-between overflow-y-auto bg-white backdrop-blur-xl duration-700 ease-in-out dark:bg-neutral-900`,
     "bg-neutral-50/60 backdrop-blur-xl dark:bg-neutral-900/60",
   );
 

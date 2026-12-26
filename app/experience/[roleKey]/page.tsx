@@ -129,7 +129,7 @@ const RolePage: React.FC<{ params: Params }> = async ({ params }) => {
                       src={companyData.logo}
                       alt={`Logo for ${companyData.name}`}
                       fill={true}
-                      className="rounded-full object-cover shadow-lg transition-all duration-500 ease-in-out"
+                      className="rounded-full object-contain shadow-lg transition-all duration-500 ease-in-out"
                       quality={30}
                       loading="eager"
                       priority
@@ -141,7 +141,7 @@ const RolePage: React.FC<{ params: Params }> = async ({ params }) => {
 
             <div className="flex h-full items-center">
               {companyData.website ? (
-                <p className="mt-4 text-left font-bold text-2xl text-neutral-600 transition-all duration-300 ease-in-out hover:text-red-700 lg:mt-0 lg:ml-8 dark:text-neutral-300 dark:hover:text-red-300">
+                <p className="mt-4 text-left text-2xl font-bold text-neutral-600 transition-all duration-300 ease-in-out hover:text-red-700 lg:mt-0 lg:ml-8 dark:text-neutral-300 dark:hover:text-red-300">
                   <Link
                     href={companyData.website}
                     target="_blank"
@@ -151,7 +151,7 @@ const RolePage: React.FC<{ params: Params }> = async ({ params }) => {
                   </Link>
                 </p>
               ) : (
-                <p className="mt-4 text-left font-bold text-2xl text-neutral-600 lg:mt-0 lg:ml-8 dark:text-neutral-300">
+                <p className="mt-4 text-left text-2xl font-bold text-neutral-600 lg:mt-0 lg:ml-8 dark:text-neutral-300">
                   {companyData.name}
                 </p>
               )}
@@ -223,7 +223,7 @@ const RolePage: React.FC<{ params: Params }> = async ({ params }) => {
                   className="flex w-full justify-center md:justify-start"
                 >
                   <Button>
-                    <div className="flex w-full justify-center gap-4 align-center md:justify-start">
+                    <div className="align-center flex w-full justify-center gap-4 md:justify-start">
                       <BsArrowUpRightCircle size={26} />
                       <p>{`${companyData.name} website`}</p>
                     </div>

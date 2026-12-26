@@ -34,7 +34,7 @@ const CourseItem: React.FC<CourseItemProps> = ({ courseKey }) => {
               height={160}
               quality={60}
               loading="lazy"
-              className="transform cursor-pointer rounded-full shadow-md transition-all duration-500 ease-in-out md:hover:scale-105 md:hover:shadow-xl"
+              className="transform cursor-pointer rounded-full bg-white object-contain shadow-md transition-all duration-500 ease-in-out md:hover:scale-105 md:hover:shadow-xl"
             />
           </Link>
         </div>
@@ -43,12 +43,12 @@ const CourseItem: React.FC<CourseItemProps> = ({ courseKey }) => {
       <div className="flex flex-col gap-5 px-4 py-4">
         {/* Certificate Title */}
         <Link href={`${basePath}/${courseKey}`}>
-          <h1 className="text-center font-bold text-3xl transition-colors duration-700 ease-in-out md:text-4xl md:hover:text-red-500 md:dark:hover:text-red-800">
+          <h1 className="text-center text-3xl font-bold transition-colors duration-700 ease-in-out md:text-4xl md:hover:text-red-500 md:dark:hover:text-red-800">
             {courseData.name}
           </h1>
         </Link>
 
-        <p className="text-center text-neutral-500 text-xl leading-7 dark:text-neutral-400">
+        <p className="text-center text-xl leading-7 text-neutral-500 dark:text-neutral-400">
           {courseData.category}
         </p>
 

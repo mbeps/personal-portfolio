@@ -151,7 +151,7 @@ const ModulePage: React.FC<{ params: Params }> = async ({ params }) => {
           {moduleData.score && (
             <Card>
               <CardContent className="py-5">
-                <div className="flex w-full space-x-1 text-neutral-800 text-xl dark:text-neutral-300">
+                <div className="flex w-full space-x-1 text-xl text-neutral-800 dark:text-neutral-300">
                   <p className="font-bold">Score:</p>
                   <p>{moduleData.score}</p>
                 </div>

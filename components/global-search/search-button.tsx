@@ -216,7 +216,7 @@ const GlobalSearch: React.FC = () => {
         />
         <TooltipContent className="flex flex-col items-center text-center">
           <p>Global Search</p>
-          <div className="flex flex-row space-x-1 text-neutral-600 text-sm dark:text-neutral-300">
+          <div className="flex flex-row space-x-1 text-sm text-neutral-600 dark:text-neutral-300">
             <Kbd>Ctrl</Kbd>
             <Kbd>K</Kbd>
             <p>/</p>

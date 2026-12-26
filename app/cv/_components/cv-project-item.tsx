@@ -14,7 +14,7 @@ const CvProjectItem: React.FC<CvProjectItemProps> = ({
   return (
     <div className="mb-6 break-inside-avoid">
       <div className="mb-2 flex flex-col items-start justify-between md:flex-row md:items-center">
-        <h3 className="font-bold text-2xl">{project.name}</h3>
+        <h3 className="text-2xl font-bold">{project.name}</h3>
       </div>
 
       <p className="mb-3 text-lg text-neutral-700 dark:text-neutral-300">

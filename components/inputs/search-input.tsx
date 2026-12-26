@@ -49,21 +49,7 @@ const SearchInput: React.FC<SearchInputProps> = ({
   }
 
   const combinedClassName: string = twMerge(
-    `
-      w-full h-12
-      px-2 pl-12
-      border 
-      overflow-auto
-      bg-neutral-100 dark:bg-neutral-800
-      text-neutral-700 dark:text-neutral-200
-      border-neutral-300 dark:border-neutral-700 
-      focus:border-red-500 dark:focus:border-red-900
-      hover:border-red-500 dark:hover:border-red-800
-      focus:outline-hidden
-      rounded-xl
-      shadow-xs hover:shadow-lg focus:shadow-lg
-      transition-all ease-out duration-500
-    `,
+    `h-12 w-full overflow-auto rounded-xl border border-neutral-300 bg-neutral-100 px-2 pl-12 text-neutral-700 shadow-xs transition-all duration-500 ease-out hover:border-red-500 hover:shadow-lg focus:border-red-500 focus:shadow-lg focus:outline-hidden dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-200 dark:hover:border-red-800 dark:focus:border-red-900`,
     className,
   );
 

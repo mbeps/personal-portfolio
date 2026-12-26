@@ -82,7 +82,7 @@ const FilterSection: React.FC<FilterSectionProps> = ({
                 size={28}
                 className="text-neutral-600 dark:text-neutral-400"
               />
-              <span className="font-semibold text-lg text-neutral-600 dark:text-neutral-400">
+              <span className="text-lg font-semibold text-neutral-600 dark:text-neutral-400">
                 {message}
               </span>
             </span>

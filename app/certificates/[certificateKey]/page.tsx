@@ -31,7 +31,7 @@ type SearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
 
 /**
  * Builds SEO metadata for a certificate detail page so the route slug, issuer, and skills feed into the head tags.
- * Certificates live under `public/certificates/{certificateKey}.jpg`, so the slug directly maps to the asset used here.
+ * Certificates live under `public/certificates/{certificateKey}.svg`, so the slug directly maps to the asset used here.
  *
  * @param props Params promise resolved by Next.
  * @param parent Parent metadata from the layout pipeline.
@@ -71,7 +71,7 @@ export const generateStaticParams = async () => {
 };
 
 /**
- * Certificate detail view that ties the route slug to images stored under `public/certificates/{key}.jpg` and shared skills tables.
+ * Certificate detail view that ties the route slug to images stored under `public/certificates/{key}.svg` and shared skills tables.
  * Reuses the same MaterialList and Tag components as other material routes so filters and related items feel consistent.
  *
  * @param params Dynamic slug for the certificate.
@@ -110,6 +110,7 @@ const CertificatesPage: React.FC<{ params: Params }> = async ({ params }) => {
                     className="rounded-xl object-cover"
                     fill={true}
                     priority={true}
+                    unoptimized={true}
                   />
                 </AspectRatio>
               </CardContent>
@@ -118,7 +119,7 @@ const CertificatesPage: React.FC<{ params: Params }> = async ({ params }) => {
 
           {/* Credential ID */}
           <div className="flex w-full flex-col align-middle">
-            <p className="wrap-break-word overflow-auto text-center text-l text-neutral-400 leading-7 dark:text-neutral-600">
+            <p className="text-l overflow-auto text-center leading-7 wrap-break-word text-neutral-400 dark:text-neutral-600">
               {certificateKey}
             </p>
           </div>
@@ -188,7 +189,7 @@ const CertificatesPage: React.FC<{ params: Params }> = async ({ params }) => {
                           className="w-auto md:w-full"
                         >
                           <Button variant="default">
-                            <div className="flex w-full justify-center gap-4 align-center md:justify-start">
+                            <div className="align-center flex w-full justify-center gap-4 md:justify-start">
                               <BsArrowUpRightCircle size={26} />
                               <p>Issuer Page</p>
                             </div>

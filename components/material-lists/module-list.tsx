@@ -59,7 +59,7 @@ const ModuleList: React.FC<ModuleListProps> = ({
                             .name
                         }
                       </div>
-                      <div className="text-neutral-400 text-sm italic dark:text-red-200">
+                      <div className="text-sm text-neutral-400 italic dark:text-red-200">
                         {
                           courseDatabaseMap[
                             moduleDatabaseMap[moduleKey as ModuleDatabaseKeys]
