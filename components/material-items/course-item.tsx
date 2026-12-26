@@ -34,7 +34,7 @@ const CourseItem: React.FC<CourseItemProps> = ({ courseKey }) => {
               height={160}
               quality={60}
               loading="lazy"
-              className="transform cursor-pointer rounded-full shadow-md transition-all duration-500 ease-in-out md:hover:scale-105 md:hover:shadow-xl"
+              className="transform cursor-pointer rounded-full bg-white object-contain shadow-md transition-all duration-500 ease-in-out md:hover:scale-105 md:hover:shadow-xl"
             />
           </Link>
         </div>

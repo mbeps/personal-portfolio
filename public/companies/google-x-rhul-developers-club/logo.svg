@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="256" height="256" role="img" aria-label="Google Developers bracket logo">
+  <g transform="translate(13.0874 31.0656) scale(0.191257)">
+    <g fill="none" stroke-width="60" stroke-linecap="round">
+      <line x1="40" y1="99" x2="147" y2="40" stroke="#F83125" />
+      <line x1="40" y1="99" x2="147" y2="158" stroke="#2484FB" />
+      <line x1="346" y1="99" x2="239" y2="158" stroke="#FFBE00" />
+      <line x1="346" y1="99" x2="239" y2="40" stroke="#009B4B" />
+    </g>
+  </g>
+</svg>

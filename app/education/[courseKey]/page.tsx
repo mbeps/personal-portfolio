@@ -144,7 +144,7 @@ const CoursesPage: React.FC<{
                   src={courseData.logo}
                   alt={`Logo for ${courseData.name}`}
                   fill={true}
-                  className="rounded-full object-cover shadow-sm transition-all duration-500 ease-in-out"
+                  className="rounded-full object-contain shadow-sm transition-all duration-500 ease-in-out"
                   quality={30}
                   priority
                 />

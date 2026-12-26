@@ -129,7 +129,7 @@ const RolePage: React.FC<{ params: Params }> = async ({ params }) => {
                       src={companyData.logo}
                       alt={`Logo for ${companyData.name}`}
                       fill={true}
-                      className="rounded-full object-cover shadow-lg transition-all duration-500 ease-in-out"
+                      className="rounded-full object-contain shadow-lg transition-all duration-500 ease-in-out"
                       quality={30}
                       loading="eager"
                       priority

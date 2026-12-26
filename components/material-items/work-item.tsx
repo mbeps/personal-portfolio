@@ -59,7 +59,7 @@ const WorkItem: React.FC<WorkItemProps> = ({ roleKey }) => {
                     alt={`Logo for ${companyData.name}`}
                     fill={true}
                     sizes="80px"
-                    className="rounded-full object-cover shadow-lg transition-all duration-500 ease-in-out"
+                    className="rounded-full object-contain shadow-lg transition-all duration-500 ease-in-out"
                     quality={30}
                     loading="eager"
                     priority
