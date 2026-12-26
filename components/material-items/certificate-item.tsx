@@ -54,8 +54,8 @@ const CertificateItem: React.FC<CertificateItemProps> = ({
                 alt={`${certificateData.name} certificate image`}
                 fill={true}
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                quality={20}
                 loading="lazy"
+                unoptimized={true}
                 className="cursor-pointer rounded-xl object-cover"
               />
             </AspectRatio>

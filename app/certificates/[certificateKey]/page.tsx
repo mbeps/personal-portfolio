@@ -31,7 +31,7 @@ type SearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
 
 /**
  * Builds SEO metadata for a certificate detail page so the route slug, issuer, and skills feed into the head tags.
- * Certificates live under `public/certificates/{certificateKey}.jpg`, so the slug directly maps to the asset used here.
+ * Certificates live under `public/certificates/{certificateKey}.svg`, so the slug directly maps to the asset used here.
  *
  * @param props Params promise resolved by Next.
  * @param parent Parent metadata from the layout pipeline.
@@ -71,7 +71,7 @@ export const generateStaticParams = async () => {
 };
 
 /**
- * Certificate detail view that ties the route slug to images stored under `public/certificates/{key}.jpg` and shared skills tables.
+ * Certificate detail view that ties the route slug to images stored under `public/certificates/{key}.svg` and shared skills tables.
  * Reuses the same MaterialList and Tag components as other material routes so filters and related items feel consistent.
  *
  * @param params Dynamic slug for the certificate.
@@ -110,6 +110,7 @@ const CertificatesPage: React.FC<{ params: Params }> = async ({ params }) => {
                     className="rounded-xl object-cover"
                     fill={true}
                     priority={true}
+                    unoptimized={true}
                   />
                 </AspectRatio>
               </CardContent>

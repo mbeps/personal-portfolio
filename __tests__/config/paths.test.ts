@@ -47,7 +47,7 @@ describe("PATHS constants", () => {
     expect(
       PATHS.CERTIFICATES(CertificateDatabaseKeys.UdemyMachineLearningAtoZ),
     ).toBe(
-      `/certificates/${CertificateDatabaseKeys.UdemyMachineLearningAtoZ}.jpg`,
+      `/certificates/${CertificateDatabaseKeys.UdemyMachineLearningAtoZ}.svg`,
     );
 
     const eduPaths = PATHS.EDUCATION(

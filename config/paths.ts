@@ -44,7 +44,7 @@ export const PATHS = {
     RESPONSIBILITIES: `public${ROLES_BASE}/${roleKey}/responsibilities.md`,
   }),
   CERTIFICATES: (certificateKey: CertificateDatabaseKeys) =>
-    `${CERTIFICATES_BASE}/${certificateKey}.jpg`,
+    `${CERTIFICATES_BASE}/${certificateKey}.svg`,
   EDUCATION: (courseKey: CourseDatabaseKeys) => ({
     LOGO: `${EDUCATION_BASE}/${courseKey}/logo.svg`,
     CERTIFICATE: `${EDUCATION_BASE}/${courseKey}/certificate.jpg`,
